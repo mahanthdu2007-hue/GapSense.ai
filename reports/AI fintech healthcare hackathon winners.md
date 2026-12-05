@@ -184,3 +184,47 @@ The extra day goes to depth that judges can see, not breadth. Add one regional l
 The deeper lesson in this record is that the winning unit is not "an AI model for a domain" but **an intervention point**: the moment in a workflow where a decision gets made and AI can change it with evidence. Examples are the claim before adjudication, the vault before withdrawal, the CHW visit before referral, and the payment before it leaves. Past winners found intervention points that institutions already cared about and proved them live. Overused ideas fail because they lack one: a budgeting chatbot or a fraud classifier on Kaggle data intervenes in nothing. For Indian judges in 2026, the most valuable unclaimed intervention point is the coerced payment. Regulators have built transaction-side tools (MuleHunter.AI) and funded transaction-side winners, yet losses have moved into the phone call that precedes the transfer.
 
 Two forward-looking implications follow. First, India Stack rails (AA, ABDM, Bhashini) are conspicuously absent from verified winners, even though every Indian sponsor talks about them. The first teams to make them visibly work in a demo should enjoy a novelty premium that will not last. Second, the agent-safety pattern that won crypto hackathons in 2026 (guardians, firewalls, abstention) is about to migrate to mainstream fintech and health judging. "AI that knows when to stop" is becoming the core of the pitch rather than a footnote. The main uncertainty is evidentiary: many winner details came from snippets, and no source quantifies judge preferences directly. So confirm the target event's rubric and sponsor list before committing. Re-rank the shortlist against them, not against this report's defaults.
+
+---
+
+## Update after the LinkedIn and web check (5 Dec 2026)
+
+I searched public LinkedIn posts, Devpost and news. These change the ranking.
+
+### 1. Scam detection by itself is now crowded, so Kavach-Call has to change
+- **Google already does it on the phone.** Gemini Nano scam-call detection runs on the device in India, but only on Pixel 9 and newer. Screen-share warnings already fire when you open Google Pay or Paytm during a call. [The Logical Indian](https://thelogicalindian.com/google-launches-on-device-ai-scam-detection-for-indian-users-amid-surge-in-digital-fraud/), [TechCrunch](https://techcrunch.com/?p=3069840), [India.com](https://www.india.com/technology/google-boosts-digital-safety-in-india-with-ai-driven-scam-detection-and-new-android-security-features-8193858/)
+- **Student teams have built many scam checkers:**
+  - ScamTrace AI, CrossCheck and AI ScamShield were winners at ForgeHacks 2026. [ScamTrace](https://devpost.com/software/scamtrace-ai), [CrossCheck](https://devpost.com/software/crosscheck-um31i0)
+  - Scam Shield was built at the ET AI Hackathon 2026. [LinkedIn](https://www.linkedin.com/in/achal-gupta-540b927)
+  - Scam Sentinel is a multilingual voice tool from an SIH team. [LinkedIn](https://www.linkedin.com/in/rohith-krishna72)
+  - ScammerGetScammed was built at Cal Hacks. [LinkedIn](https://www.linkedin.com/in/aneeshratnala/)
+- **Takeaway:** a demo that just says "AI detects scam call" will look like what judges have already seen. **Pivot Kavach-Call to stopping the payment, not spotting the call:**
+  - It works on cheap Android phones, which Google's feature doesn't cover.
+  - The risk signal goes to the payment step, not just a warning screen.
+  - A trusted family member co-approves big transfers during a risky call.
+  - It produces an explanation the bank can audit, mapped to RBI's FREE-AI principles.
+  - Pitch line: "Google warns Pixel owners. We stop the ₹5 lakh transfer on a ₹8,000 phone."
+
+### 2. ClaimSetu is still open, but part of it is taken
+- An NHA hackathon winner in March 2026 built a "quick claim FHIR bundle from any diagnostics or discharge report." [LinkedIn](https://www.linkedin.com/in/amey6991) The May 2026 PM-JAY auto-adjudication winners took the insurer's side, checking claims against the treatment guidelines.
+- **Gap that remains:** the **hospital-side pre-submission check**. Before a claim is filed, predict which checks it will fail and say exactly which document or field to fix. Frame it as "the hospital's mirror of the winning NHA engine."
+
+### 3. Voice-first Indic health is winning in 2026, which supports ASHA-Saathi
+- **KaviCare** won Next Bharat Ventures' India AI Hackathon in Bengaluru (July 2026, rural-health theme). It is a voice-first companion for after the clinic visit. **Ayu App** was runner-up: a multilingual voice agent that escalates severe cases to a human. [Next Bharat](https://nextbharat.ventures/build-your-bharat-hackathon), [LinkedIn](https://www.linkedin.com/in/charu-shanker-17323150/)
+- **Forge** won three prizes at the UC Berkeley AI Hackathon 2026: clinics describe a tool in plain language and get permanent, verified tools. [Devpost](https://ai-hackathon-2026.devpost.com/project-gallery), [LinkedIn](https://www.linkedin.com/posts/arjun-vivek_me-and-steven-kuzhipala-won-at-the-university-activity-7475416164836356097-xWxz)
+- **The AWS AI for Bharat Hackathon (~96k registrations)** was won with vernacular WhatsApp-first assistants, such as Bimasathi's crop-insurance claims in 7 languages. [YourStory](https://yourstory.com/2026/06/crop-insurance-conversational-analytics-ai-for-bharat-hackathon), [IIIT-Delhi](https://www.iiitd.ac.in/sites/default/files/docs/pressreleases/2026/AWS%20Hackathon%20press%20note_iiitd-April%202026.pdf)
+- **Takeaway:** voice plus Indian languages plus a safe hand-off to a human is a proven winning pattern. ASHA-Saathi has to go further than KaviCare: offline, a danger-sign protocol based on standard guidelines, and a referral linked to the patient's ABHA health ID.
+
+### 4. Safe agents that handle money keep winning, which supports Mandate Firewall
+- **VeriBook** won the CFO track at Syndicate by Maximor 2026. It is an accounts-payable agent that can *hold* invoices but never *approve* them. [Devpost](https://syndicate-by-maximor.devpost.com/project-gallery?page=2)
+- **LoanLens AI** won the LandingAI Financial AI Hackathon in 2025. A 2026 London win for "adversarial governance for spending agents" turned up in a LinkedIn snippet only, and I couldn't verify it.
+
+### Revised shortlist
+| Rank | Idea | Why it moved |
+|---|---|---|
+| 1 | **ClaimSetu**, hospital-side pre-submission PM-JAY claim check | Clear gap next to proven NHA wins; counts for both fintech and healthcare; runs on Synthea data and the treatment-guideline PDFs |
+| 2 | **Kavach, rebuilt as a payment hold** (risk signal stops the payment, family co-approval, works on cheap phones) | Still the biggest problem, but only if pitched as different from Google and the student scam checkers |
+| 3 | **ASHA-Saathi**, offline voice triage with ABHA referral | Voice-first rural health is proven (KaviCare, Ayu); offline plus the protocol is the edge |
+| 4 | **Mandate Firewall** for AI agents that spend money | The "hold, don't approve" agent pattern is winning; strongest at hackathons with an agents or crypto sponsor |
+
+**The deciding factor is the hackathon itself.** Its sponsors, judges and rubric should choose between #1 and #2.
